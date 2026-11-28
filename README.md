@@ -45,7 +45,7 @@ Architecture (same as the paper): Input -> Embedding (300-d, dropout 0.3, L2 0.0
 
 | Setting | Paper | Ours |
 |---|---|---|
-| Embedding | 300-d GloVe (English) | 300-d pretrained Arabic vectors: [to be chosen] |
+| Embedding | 300-d GloVe (English) | 300-d pretrained Arabic FastText embeddings (cc.ar.300) |
 | BiLSTM units | 16 | 16 |
 | Pooling | Global max + global average | Global max + global average |
 | Output | 1 unit, sigmoid | 1 unit, sigmoid |
