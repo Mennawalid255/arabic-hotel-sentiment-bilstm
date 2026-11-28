@@ -53,8 +53,8 @@ Architecture (same as the paper): Input -> Embedding (300-d, dropout 0.3, L2 0.0
 | Optimizer | RMSprop | RMSprop |
 | Learning rate | 0.0001 | 0.0001 |
 | Batch size | 64 | 64 |
-| Dropout | 0.3 (embedding, BiLSTM, recurrent) | 0.3 |
-| L2 regularization | 0.001 (embedding, BiLSTM) | 0.001 |
+| Dropout | 0.3 (Embedding, BiLSTM, recurrent) | 0.3 (Embedding, BiLSTM, recurrent) |
+| L2 regularization | 0.001 (Embedding, BiLSTM) | 0.001 (Embedding, BiLSTM) |
 | Max length | 40 (MR), 400 (IMDb), 45 (SST2) | [chosen on validation] |
 | Epochs | 70 (MR), 45 (IMDb), 70 (SST2) | [chosen on validation] |
 | Training approach | 10-fold CV (MR, IMDb), train/val/test (SST2) | One stratified train/val/test split |
