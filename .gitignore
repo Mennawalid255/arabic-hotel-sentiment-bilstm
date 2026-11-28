@@ -1,0 +1,7 @@
+# Pre-trained FastText Embeddings
+embeddings/
+*.bin
+*.bin.gz
+
+# Generated Embedding Matrices
+artifacts/embedding_matrix.npy
