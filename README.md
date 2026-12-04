@@ -96,6 +96,7 @@ Per-class precision, recall and F1 and the confusion matrix for our model and th
 ## 7. How to Run
 1. Clone the repository: `git clone [repo-url]`
 2. Install the libraries: `pip install -r requirements.txt`
-3. Download `balanced-reviews` from the HARD repository (link above) and put it in `data/`. Download the Arabic embedding file: [link].
-4. Run the notebooks in this order: `01` to `07` (each notebook uses the files saved by the previous ones; run all cells from top to bottom).
-5. Demo app (bonus): `[streamlit run app/app.py | python app/app.py]`
+3. Download `balanced-reviews` from the HARD repository (link above) and put it in `data/`.
+4. Download the Arabic embedding file: [(https://dl.fbaipublicfiles.com/fasttext/vectors-crawl/cc.ar.300.vec.gz)].
+5. Run the notebooks in this order: `01` to `07` (each notebook uses the files saved by the previous ones; run all cells from top to bottom).
+6. Demo app (bonus): `[streamlit run app/app.py | python app/app.py]`
