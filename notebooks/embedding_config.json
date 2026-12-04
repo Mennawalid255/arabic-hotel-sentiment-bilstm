@@ -1,0 +1,17 @@
+{
+  "embedding_name": "cc.ar.300.vec.gz",
+  "embedding_file": "cc.ar.300.vec.gz",
+  "dim": 300,
+  "shape": [
+    30000,
+    300
+  ],
+  "matched_words": 22697,
+  "vocab_words": 29998,
+  "word_coverage": 0.7566,
+  "oov_init": "random",
+  "pad_row": "zeros",
+  "oov_row": 1,
+  "normalize_ta": false,
+  "data_version": "v1.0"
+}

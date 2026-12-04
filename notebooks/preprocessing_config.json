@@ -1,0 +1,29 @@
+{
+  "seed": 42,
+  "ratios": [
+    0.8,
+    0.1,
+    0.1
+  ],
+  "stratified": true,
+  "n_train": 73426,
+  "n_val": 9178,
+  "n_test": 9179,
+  "MAX_WORDS": 30000,
+  "MAX_LEN": 53,
+  "vocab_size_found": 142362,
+  "vocab_size_used": 29999,
+  "pad_index": 0,
+  "oov_index": 1,
+  "oov_token": "<OOV>",
+  "padding": "post",
+  "truncating": "post",
+  "normalize_ta": false,
+  "use_stopwords": false,
+  "min_words": 1,
+  "label_map": {
+    "negative": 0,
+    "positive": 1
+  },
+  "data_version": "v1.0"
+}
