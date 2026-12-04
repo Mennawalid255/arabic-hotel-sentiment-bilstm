@@ -1,6 +1,6 @@
 {
-  "embedding_name": "cc.ar.300.vec.gz",
-  "embedding_file": "cc.ar.300.vec.gz",
+  "embedding_name": "fasttext-cc.ar.300",
+  "embedding_file": "..\\embeddings\\cc.ar.300.vec.gz",
   "dim": 300,
   "shape": [
     30000,
