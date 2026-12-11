@@ -1,0 +1,7 @@
+step,rows,negative,positive
+raw,93700,46850,46850
+after raw conflicts + duplicates,92038,46196,45842
+after cleaning,92038,46196,45842
+after removing empty cleaned reviews,92038,46196,45842
+after clean-text conflicts + duplicates,91783,46087,45696
+after short-review filter,91783,46087,45696
