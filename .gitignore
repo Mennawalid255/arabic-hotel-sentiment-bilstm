@@ -5,3 +5,7 @@ embeddings/
 
 # Generated Embedding Matrices
 artifacts/embedding_matrix.npy
+
+# Ignore all files inside model_improvement except .gitkeep
+artifacts/model_improvement/*
+!artifacts/model_improvement/.gitkeep
