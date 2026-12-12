@@ -1,0 +1,19 @@
+{
+  "max_len": 53,
+  "vocab_size": 30000,
+  "embedding": "FastText cc.ar.300",
+  "lstm_units": 16,
+  "dropout": 0.3,
+  "recurrent_dropout": 0.3,
+  "l2": 0.001,
+  "optimizer": "RMSprop",
+  "learning_rate": 0.0001,
+  "batch_size": 64,
+  "max_epochs": 70,
+  "early_stopping_patience": 5,
+  "epochs_run": 20,
+  "best_epoch": 20,
+  "best_val_accuracy": 0.892,
+  "best_val_bce": 0.2745,
+  "training_minutes": 133.2
+}
