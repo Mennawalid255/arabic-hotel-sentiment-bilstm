@@ -23,14 +23,18 @@ We re-implement the model of a published paper (a single-layered BiLSTM for bina
 | SST2 | 85.78 | 85.775 |
 
 ## 3. Our Dataset
-- **Name:** HARD: Hotel Arabic-Reviews Dataset
-- **Link:** https://github.com/abedkhooli/HARD-Arabic-Dataset-v1
-- **Source:** hotel reviews in Arabic (Modern Standard Arabic and dialects) collected from Booking.com in June/July 2016
-- **File used:** `balanced-reviews` (93,700 reviews: 46,850 positive and 46,850 negative)
-- **Labels:** ratings 4 and 5 are positive, ratings 1 and 2 are negative (neutral reviews are not included)
-- **Classes:** 2
-- **Split:** stratified train / validation / test, fixed seed. Planned 70/15/15: about 65,590 / 14,055 / 14,055 reviews. Final sizes: [confirm after the split]
-- **Citation:** Elnagar A., Khalifa Y.S., Einea A. (2018). Hotel Arabic-Reviews Dataset Construction for Sentiment Analysis Applications. In: Intelligent Natural Language Processing: Trends and Applications, Studies in Computational Intelligence, vol 740, pp. 35-52. Springer. https://doi.org/10.1007/978-3-319-67056-0_3
+We use the balanced subset of HARD (Hotel Arabic-Reviews Dataset), which contains hotel reviews collected from Booking.com in Modern Standard and dialectal Arabic.
+•	Link: github.com/elnagara/HARD-Arabic-Dataset
+•	Citation: Elnagar, A., Khalifa, Y. S., & Einea, A. (2018). Hotel Arabic-reviews dataset construction for sentiment analysis applications. In Intelligent Natural Language Processing: Trends and Applications (pp. 35–52). Springer.
+•	Number of samples: 93,700 reviews originally; 91,783 after removing duplicates and conflicting labels.
+•	Classes: 2. Negative (label 0, ratings 1–2) and positive (label 1, ratings 4–5). There are no neutral (rating 3) reviews.
+The data was split 80/10/10 into training, validation and test sets, stratified by label, with random seed 42. No cleaned text appears in more than one set.
+Split	Reviews	Negative	Positive	Mean words	Median words
+Training	73,426	36,869	36,557	18.8	13
+Validation	9,178	4,609	4,569	19.1	13
+Test	9,179	4,609	4,570	19.1	13
+Total	91,783	46,087	45,696		
+
 
 ## 4. Preprocessing
 - Load the original `balanced-reviews` file (TSV/CSV).
