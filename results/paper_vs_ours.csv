@@ -1,0 +1,6 @@
+,Accuracy (%),F1 (%)
+Paper - MR,80.5,80.495
+Paper - IMDb,90.585,90.58
+Paper - SST2,85.78,85.775
+Ours - BiLSTM on HARD,88.38,88.38
+Ours - LSTM baseline on HARD,90.57,90.56

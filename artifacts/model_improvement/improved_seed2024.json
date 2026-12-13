@@ -1,0 +1,13 @@
+{
+  "model": "improved",
+  "seed": 2024,
+  "params": 5277477,
+  "val_accuracy": 0.7878440366972477,
+  "val_precision": 0.7877945361860621,
+  "val_recall": 0.7878778311021302,
+  "val_f1": 0.7878102709194055,
+  "val_bce": 0.48352285026046965,
+  "val_loss_with_l2": 17.034683227539062,
+  "best_val_acc_epoch (diagnostic)": 44,
+  "train_seconds": 2204.06433596
+}
