@@ -11,9 +11,9 @@
   "batch_size": 64,
   "max_epochs": 70,
   "early_stopping_patience": 5,
-  "epochs_run": 20,
-  "best_epoch": 20,
-  "best_val_accuracy": 0.892,
-  "best_val_bce": 0.2745,
-  "training_minutes": 133.2
+  "epochs_run": 62,
+  "best_epoch": 57,
+  "best_val_accuracy": 0.8985,
+  "best_val_bce": 0.2518,
+  "training_minutes": 260.7
 }
