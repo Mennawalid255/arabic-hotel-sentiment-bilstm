@@ -1,0 +1,4 @@
+Experiment,Val Accuracy (%),Val Macro F1 (%)
+"Exp 1 (LR=1e-3, Drop=0.3)",87.16,87.15
+"Exp 2 (LR=1e-4, Drop=0.3)",65.33,64.87
+"Exp 3 (LR=1e-3, Drop=0.5)",87.22,87.21

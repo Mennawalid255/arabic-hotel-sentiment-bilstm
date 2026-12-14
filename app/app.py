@@ -11,7 +11,14 @@ from keras.preprocessing.sequence import pad_sequences
 
 
 ROOT = Path(__file__).resolve().parents[1]
-MODEL_PATH = ROOT / "results" / "bilstm_best.keras"
+MODEL_PATH = next(
+    path
+    for path in (
+        ROOT / "results" / "bilstm_best.keras",
+        ROOT / "results" / "bilstm_best_70.keras",
+    )
+    if path.exists()
+)
 TOKENIZER_PATH = ROOT / "artifacts" / "tokenizer.pkl"
 PREPROCESSING_PATH = ROOT / "artifacts" / "preprocessing_config.json"
 
